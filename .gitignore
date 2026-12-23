@@ -1,0 +1,25 @@
+Arduino IDE temporary files
+
+*.ino.eep
+*.ino.hex
+*.ino.elf
+
+Build folders
+
+build/
+cmake-build-*/
+
+Backup files
+
+*.bak
+*.tmp
+
+Operating system files
+
+.DS_Store
+Thumbs.db
+
+Editor folders
+
+.vscode/
+.idea/
